@@ -2,7 +2,7 @@
 
 Official documentation site for **Lord of Dice**, a mobile game by **High Tide Pacific**.
 
-**Live site:** https://lopacn.github.io/lord-of-dice-docs/
+**Live site:** https://high-tide-pacific.github.io/lord-of-dice-docs/
 
 ## GitHub Pages Configuration
 
